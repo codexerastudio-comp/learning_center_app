@@ -23,3 +23,7 @@ Programming Language,Dart / Kotlin / Swift,Core language used for application lo
 Framework,Flutter / Android Native / React Native,Platform used for building the user interface.
 Backend/Database,Firebase Firestore / Custom API,Used for managing user accounts and subject information.
 Authentication,Firebase Authentication / Custom Service,Handles user login and registration processes.
+
+
+<img width="704" height="1472" alt="Gemini_Generated_Image_a3ycrra3ycrra3yc" src="https://github.com/user-attachments/assets/60eea548-f1e9-4fcb-8466-0eba234aaaf6" />
+
